@@ -1,0 +1,30 @@
+# Nested copy of the sibling PaintBrush project (reference copy - do not publish)
+old_estable/
+Copia de */
+Backup_old/
+
+# Flash / ActionScript build intermediates
+bin/
+obj/
+build/
+Debug/
+Release/
+x64/
+dist/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# IDE / editor local files
+.vs/
+.idea/
+.settings/
+*.user
+*.sublime-workspace
+
+# Logs and OS metadata
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store

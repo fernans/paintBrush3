@@ -1,0 +1,408 @@
+﻿
+2012.07.09 19:24:09 (Mon)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and found fault with the last one...
+    -to
+Not enough arguments supplied for option: -to
+2012.07.09 19:24:09 (Mon)-------------End of Session------------------
+
+2012.07.11 18:08:43 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+
+2012.07.11 18:08:45 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Error: Can't resolve hostname (XXX-XXX-XXX — private domain).
+2012.07.11 18:08:46 (Wed)-------------End of Session------------------
+Error: Can't resolve hostname (XXX-XXX-XXX — private domain).
+2012.07.11 18:08:48 (Wed)-------------End of Session------------------
+
+2012.07.11 18:09:16 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.11 18:09:20 (Wed)-------------End of Session------------------
+
+2012.07.11 18:09:30 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+
+2012.07.11 18:09:33 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.11 18:09:34 (Wed)-------------End of Session------------------
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.11 18:09:36 (Wed)-------------End of Session------------------
+
+2012.07.11 18:10:57 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Error: Can't resolve hostname (XXX-XXX-XXX — private domain).
+2012.07.11 18:10:57 (Wed)-------------End of Session------------------
+
+2012.07.11 18:10:59 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Error: Can't resolve hostname (XXX-XXX-XXX — private domain).
+2012.07.11 18:10:59 (Wed)-------------End of Session------------------
+
+2012.07.11 18:11:02 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Error: Can't resolve hostname (XXX-XXX-XXX — private domain).
+2012.07.11 18:11:02 (Wed)-------------End of Session------------------
+
+2012.07.11 18:11:04 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Error: Can't resolve hostname (XXX-XXX-XXX — private domain).
+2012.07.11 18:11:04 (Wed)-------------End of Session------------------
+
+2012.07.11 18:12:06 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:12:06 (Wed)-------------End of Session------------------
+
+2012.07.11 18:12:08 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:12:08 (Wed)-------------End of Session------------------
+
+2012.07.11 18:12:10 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:12:10 (Wed)-------------End of Session------------------
+
+2012.07.11 18:12:12 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:12:12 (Wed)-------------End of Session------------------
+
+2012.07.11 18:12:14 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:12:14 (Wed)-------------End of Session------------------
+
+2012.07.11 18:12:16 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:12:16 (Wed)-------------End of Session------------------
+
+2012.07.11 18:14:08 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:14:08 (Wed)-------------End of Session------------------
+
+2012.07.11 18:14:10 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:14:10 (Wed)-------------End of Session------------------
+
+2012.07.11 18:14:12 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:14:12 (Wed)-------------End of Session------------------
+
+2012.07.11 18:14:14 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:14:14 (Wed)-------------End of Session------------------
+
+2012.07.11 18:14:16 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:14:16 (Wed)-------------End of Session------------------
+
+2012.07.11 18:16:52 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:16:52 (Wed)-------------End of Session------------------
+
+2012.07.11 18:16:54 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:16:54 (Wed)-------------End of Session------------------
+
+2012.07.11 18:16:56 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:16:56 (Wed)-------------End of Session------------------
+
+2012.07.11 18:16:58 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:16:58 (Wed)-------------End of Session------------------
+
+2012.07.11 18:17:00 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:17:00 (Wed)-------------End of Session------------------
+
+2012.07.11 18:17:02 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:17:02 (Wed)-------------End of Session------------------
+
+2012.07.11 18:17:04 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:17:04 (Wed)-------------End of Session------------------
+
+2012.07.11 18:41:27 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:41:27 (Wed)-------------End of Session------------------
+
+2012.07.11 18:41:29 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:41:29 (Wed)-------------End of Session------------------
+
+2012.07.11 18:41:31 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:41:31 (Wed)-------------End of Session------------------
+
+2012.07.11 18:41:33 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Blat saw and processed these options, and was confused by the last one...
+    -to XXX-XXX-XXX — private email
+    -f Prueba
+    Graffiti
+Do not understand argument: Graffiti
+2012.07.11 18:41:33 (Wed)-------------End of Session------------------
+
+2012.07.11 18:45:56 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+
+2012.07.11 18:45:59 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — account username
+Attached binary file: mifoto.jpg
+2012.07.11 18:46:00 (Wed)-------------End of Session------------------
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — account username
+Attached binary file: mifoto.jpg
+2012.07.11 18:46:02 (Wed)-------------End of Session------------------
+
+2012.07.11 18:50:40 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+
+2012.07.11 18:50:42 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.11 18:50:43 (Wed)-------------End of Session------------------
+
+2012.07.11 18:50:44 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.11 18:50:45 (Wed)-------------End of Session------------------
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.11 18:50:47 (Wed)-------------End of Session------------------
+
+2012.07.18 10:53:38 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+
+2012.07.18 10:53:41 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.18 10:53:43 (Wed)-------------End of Session------------------
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.18 10:53:46 (Wed)-------------End of Session------------------
+
+2012.07.18 11:58:56 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.18 11:59:00 (Wed)-------------End of Session------------------
+
+2012.07.18 12:04:45 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.18 12:04:49 (Wed)-------------End of Session------------------
+
+2012.07.18 12:06:39 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.18 12:06:45 (Wed)-------------End of Session------------------
+
+2012.07.18 13:04:54 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+
+2012.07.18 13:04:55 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.18 13:04:59 (Wed)-------------End of Session------------------
+2012.07.18 13:05:00 (Wed)-------------End of Session------------------
+
+2012.07.18 13:14:07 (Wed)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.07.18 13:14:12 (Wed)-------------End of Session------------------
